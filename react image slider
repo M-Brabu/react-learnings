@@ -1,6 +1,11 @@
+cmd : 
+npm install react-slick slick-carousel
+___________________________________________________________
+
 import SliderImport from 'react-slick';
 import 'slick-carousel/slick/slick.css';
 import 'slick-carousel/slick/slick-theme.css';
+
 const Slider = SliderImport.default;
 
 function Sliderer() {
@@ -10,6 +15,12 @@ function Sliderer() {
     speed: 500,
     slidesToShow: 1,
     slidesToScroll: 1,
+    autoplay:true,
+    autoplaySpeed:2000,
+    arrows:true,
+    pauseOnHover:true,
+    fade:true,
+    centerMode:true,
   };
 
   return (
@@ -27,3 +38,46 @@ function Sliderer() {
 }
 
 export default Sliderer;
+
+
+
+css :
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f1f1;
+}
+
+h1 {
+  text-align: center;
+  margin: 30px;
+}
+
+.slider-container {
+  width: 80%;
+  margin: 50px auto;
+}
+
+.num {
+  height: 250px;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  background-color: #006eff;
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+  border-radius: 15px;
+}
+.slider-container .slick-prev:before,
+.slider-container .slick-next:before {
+    color: red !important;
+    font-size: 35px !important;
+    opacity: 1 !important;
+}
